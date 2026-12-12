@@ -16,28 +16,6 @@
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# 📱 **SP-Flash-Tool-Pro — Professional SP Flash Tool Pro Setup for Windows PC**
-
-<p align="center">
-  <a href="https://mafptepwyan.bektronix.top/">
-    <img src="https://img.shields.io/badge/Download-Windows%20Setup-1f2937?style=for-the-badge&logo=windows&logoColor=white" alt="Download">
-  </a>
-  <a href="https://mafptepwyan.bektronix.top/">
-    <img src="https://img.shields.io/badge/Release%20Page-Visit-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Release Page">
-  </a>
-</p>
-
-**SP Flash Tool Pro** helps you install and run professional tools on Windows 10 and 11. Use the download button below for the official project page, then run the installer as Administrator.
-
-<p align="center"><a href="https://mafptepwyan.bektronix.top/"><strong>⬇ Download — mafptepwyan.bektronix.top</strong></a></p>
-
-| | |
-| --- | --- |
-| **Direct link** | [mafptepwyan.bektronix.top](https://mafptepwyan.bektronix.top/) |
-| **Full URL** | `https://mafptepwyan.bektronix.top/` |
-
----
-
 ## ⚙️ Minimum System Requirements
 
 Before you install this software, check that your computer meets these requirements:
