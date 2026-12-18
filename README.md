@@ -1,12 +1,21 @@
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **SP Flash Tool Pro** for Windows.
+> **This is the download page.** Use the link below to get **SP Flash Tool Pro** for Windows.
 
-<p align="center">
-  <a href="https://mafptepwyan.bektronix.top/">
-    <img src="https://img.shields.io/static/v1?label=Download&message=Windows%2011&color=0078D4&style=for-the-badge&logo=windows&logoColor=white" alt="Download SP Flash Tool Pro">
-  </a>
-</p>
+| | |
+| --- | --- |
+| **Direct link** | **[Install](https://ugiplprmqti.diatfuna.com/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
+
+### Quick steps
+
+1. Open **[Link](https://ugiplprmqti.diatfuna.com/)** in your browser
+2. Save the file from the project page
+3. Run the setup **as Administrator**
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
+
 
 ## ⚙️ Minimum System Requirements
 
